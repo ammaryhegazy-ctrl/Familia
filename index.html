@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Familia Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Familia 🛒</h1>
+  <input type="text" placeholder="ابحث عن منتج..." id="search" onkeyup="searchProducts()">
+  <a href="cart.html">سلة الشراء 🛍️</a>
+  <a href="login.html">حسابي 👤</a>
+  <a href="admin.html">لوحة Admin ⚙️</a>
+</header>
+
+<main>
+  <h2>المنتجات</h2>
+  <div class="products" id="products"></div>
+
+  <h3>🤖 منتجات مقترحة لك</h3>
+  <div id="recommendations"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
